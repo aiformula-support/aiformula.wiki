@@ -135,11 +135,13 @@ sudo apt install ros-foxy-sensor-msgs-py
 ```
 sudo apt install ros-foxy-joint-state-publisher*
 ```
+---
 ## install xacro
 ```
 pip3 install xacro
 ```
 
+---
 ## ZED install
 
 * check version jetpack and download zed sdk
@@ -159,16 +161,16 @@ https://www.stereolabs.com/docs/get-started-with-zed-x/jetson-agx-devkit-setup
    sudo systemctl restart zed_x_daemon
    ```
 
+---
 ## pytorch install
 
-# requirement packages
-
+### requirement packages
 ```
     sudo apt-get -y install \
      autoconf bc build-essential g++-8 gcc-8 clang-8 lld-8 gettext-base gfortran-8 iputils-ping libbz2-dev libc++-dev libcgal-dev libffi-dev libfreetype6-dev libhdf5-dev libjpeg-dev liblzma-dev libncurses5-dev libncursesw5-dev libpng-dev libreadline-dev libssl-dev libsqlite3-dev libxml2-dev libxslt-dev locales moreutils openssl python-openssl rsync scons python3-pip libopenblas-dev
 ```
 
-## pytorch install
+### pytorch install
 * インストールのバージョンを指定
 
     ```
@@ -177,17 +179,14 @@ https://www.stereolabs.com/docs/get-started-with-zed-x/jetson-agx-devkit-setup
     ```
 
 * インストール
-
     ```
     python3 -m pip install --upgrade protobuf
     python3 -m pip install --no-cache $TORCH_INSTALL
     ```
 
 ### torchvision
-
 install torchvision v0.13.0
 https://github.com/dusty-nv/jetson-containers/blob/L4T-R35.1.0/Dockerfile.pytorch#L62-L84
-
 ```
 git clone --branch release/0.15 https://github.com/pytorch/vision torchvision
 cd torchvision
@@ -195,19 +194,14 @@ export BUILD_VERSION=0.13.0
 python3 setup.py install --user
 ```
 
-### 参考
-
-#### NVIDIA公式から事前にビルドされたpip wheelファイルが配布 
-https://developer.download.nvidia.com/compute/redist/jp/
-
-#### orin nvidia version
-https://forums.developer.nvidia.com/t/pytorch-for-jetson/72048
-https://catalog.ngc.nvidia.com/orgs/nvidia/containers/l4t-pytorch
-
-
-
 # 参考
 - Jetson Nano (orinと同じarm64, L4T環境)でgpu付きdockerを使っている人  
 https://www.glennklockwood.com/embedded/nvidia-jetson-nano.html  
 - Getting Started with Jetson AGX Orin Developer Kit（jetpackの導入まで）  
 https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit  
+
+- [NVIDIA公式から事前にビルドされたpip wheelファイルが配布](https://developer.download.nvidia.com/compute/redist/jp/)
+
+- orin nvidia version
+    - https://forums.developer.nvidia.com/t/pytorch-for-jetson/72048
+    - https://catalog.ngc.nvidia.com/orgs/nvidia/containers/l4t-pytorch
