@@ -62,7 +62,5 @@ export LD_LIBRARY_PATH="/usr/local/cuda-11/lib64:$LD_LIBRARY_PATH"
 # 参考
 - Jetson Nano (orinと同じarm64, L4T環境)でgpu付きdockerを使っている人  
 https://www.glennklockwood.com/embedded/nvidia-jetson-nano.html  
-- DockerでGPU対応なコンテナ環境を整備する  
-https://qiita.com/ttsubo/items/c97173e1f04db3cbaeda#%EF%B8%8E-nvidia-container-runtime%E7%92%B0%E5%A2%83%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97  
 - Getting Started with Jetson AGX Orin Developer Kit（jetpackの導入まで）  
 https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit  
