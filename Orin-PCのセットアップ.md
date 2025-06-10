@@ -136,6 +136,11 @@ sudo apt install ros-foxy-sensor-msgs-py
 sudo apt install ros-foxy-joint-state-publisher*
 ```
 ---
+## install other required packages
+```
+sudo apt install ros-foxy-diagnostic-* ros-foxy-nmea-msgs ros-foxy-geographic-msgs ros-foxy-robot-localization
+```
+---
 ## install xacro
 ```
 pip3 install xacro
