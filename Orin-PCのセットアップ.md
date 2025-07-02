@@ -138,7 +138,7 @@ sudo apt install ros-foxy-joint-state-publisher*
 ---
 ## install other required packages
 ```
-sudo apt install ros-foxy-diagnostic-* ros-foxy-nmea-msgs ros-foxy-geographic-msgs ros-foxy-robot-localization
+sudo apt install ros-foxy-diagnostic-* ros-foxy-nmea-msgs ros-foxy-geographic-msgs ros-foxy-robot-localization ros-foxy-xacro
 ```
 ---
 ## install xacro
